@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 200" role="img" aria-label="Logotipo DYDUQ12">
+  <title>DYDUQ12 — Logotipo mestre</title>
+
+  <!-- CLI prompt -->
+  <g id="cli-prompt" fill="#1E222B">
+    <path d="M30 48 L86 100 L30 152 L30 124 L56 100 L30 76 Z" />
+    <rect x="30" y="166" width="56" height="14" />
+  </g>
+
+  <!-- Wordmark DYDU -->
+  <g id="wordmark-dydu" fill="#1E222B">
+    <path fill-rule="evenodd" d="M150 48 H210 L230 68 V132 L210 152 H150 Z M172 70 H198 L208 80 V120 L198 130 H172 Z" />
+    <path d="M240 48 H262 L280 88 L298 48 H320 L291 108 V152 H269 V108 Z" />
+    <path fill-rule="evenodd" d="M330 48 H390 L410 68 V132 L390 152 H330 Z M352 70 H378 L388 80 V120 L378 130 H352 Z" />
+    <path d="M420 48 H442 V152 H500 V48 H478 V130 H442 V48 Z" />
+  </g>
+
+  <!-- Monograma Q12 -->
+  <g id="monogram-q12" fill="#0047FF">
+    <path fill-rule="evenodd" d="M545 48 H615 L635 68 V132 L615 152 H545 L525 132 V68 Z M547 70 H611 L613 72 V128 L611 130 H547 Z" />
+    <path d="M588 112 L610 112 L652 152 L630 152 Z" />
+    <path d="M660 70 L682 48 V152 H660 Z" />
+    <path d="M694 48 H727 V70 L711 130 H727 V152 H694 V130 L710 70 H694 Z" />
+  </g>
+
+  <!-- Ícone de aplicativo -->
+  <g id="app-icon-q12">
+    <rect x="750" y="30" width="140" height="140" rx="28" fill="#0047FF" />
+    <g transform="translate(773.8 74) scale(0.5)" fill="#FFFFFF">
+      <path fill-rule="evenodd" d="M545 48 H615 L635 68 V132 L615 152 H545 L525 132 V68 Z M547 70 H611 L613 72 V128 L611 130 H547 Z" />
+      <path d="M588 112 L610 112 L652 152 L630 152 Z" />
+      <path d="M660 70 L682 48 V152 H660 Z" />
+      <path d="M694 48 H727 V70 L711 130 H727 V152 H694 V130 L710 70 H694 Z" />
+    </g>
+  </g>
+</svg>
