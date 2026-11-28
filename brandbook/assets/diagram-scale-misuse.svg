@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 420" role="img" aria-label="Diagrama de redução mínima e usos incorretos DYDUQ12">
+  <title>DYDUQ12 — Redução mínima e usos incorretos</title>
+
+  <defs>
+    <g id="logo-full">
+      <g fill="#1E222B">
+        <path d="M30 48 L86 100 L30 152 L30 124 L56 100 L30 76 Z" />
+        <rect x="30" y="166" width="56" height="14" />
+        <path fill-rule="evenodd" d="M150 48 H210 L230 68 V132 L210 152 H150 Z M172 70 H198 L208 80 V120 L198 130 H172 Z" />
+        <path d="M240 48 H262 L280 88 L298 48 H320 L291 108 V152 H269 V108 Z" />
+        <path fill-rule="evenodd" d="M330 48 H390 L410 68 V132 L390 152 H330 Z M352 70 H378 L388 80 V120 L378 130 H352 Z" />
+        <path d="M420 48 H442 V152 H500 V48 H478 V130 H442 V48 Z" />
+      </g>
+      <g fill="#0047FF">
+        <path fill-rule="evenodd" d="M545 48 H615 L635 68 V132 L615 152 H545 L525 132 V68 Z M547 70 H611 L613 72 V128 L611 130 H547 Z" />
+        <path d="M588 112 L610 112 L652 152 L630 152 Z" />
+        <path d="M660 70 L682 48 V152 H660 Z" />
+        <path d="M694 48 H727 V70 L711 130 H727 V152 H694 V130 L710 70 H694 Z" />
+        <rect x="750" y="30" width="140" height="140" rx="28" />
+      </g>
+      <g transform="translate(773.8 74) scale(0.5)" fill="#FFFFFF">
+        <path fill-rule="evenodd" d="M545 48 H615 L635 68 V132 L615 152 H545 L525 132 V68 Z M547 70 H611 L613 72 V128 L611 130 H547 Z" />
+        <path d="M588 112 L610 112 L652 152 L630 152 Z" />
+        <path d="M660 70 L682 48 V152 H660 Z" />
+        <path d="M694 48 H727 V70 L711 130 H727 V152 H694 V130 L710 70 H694 Z" />
+      </g>
+    </g>
+
+    <g id="q12-mark">
+      <path fill-rule="evenodd" d="M545 48 H615 L635 68 V132 L615 152 H545 L525 132 V68 Z M547 70 H611 L613 72 V128 L611 130 H547 Z" />
+      <path d="M588 112 L610 112 L652 152 L630 152 Z" />
+      <path d="M660 70 L682 48 V152 H660 Z" />
+      <path d="M694 48 H727 V70 L711 130 H727 V152 H694 V130 L710 70 H694 Z" />
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="420" fill="#FFFFFF" />
+  <line x1="0" y1="185" x2="880" y2="185" stroke="#E2E8F0" stroke-width="1" />
+
+  <text x="24" y="26" font-family="JetBrains Mono, monospace" font-size="11" fill="#0047FF">03 // ESCALA DE REDUÇÃO MÍNIMA (DIGITAL &amp; GRÁFICA)</text>
+
+  <line x1="24" y1="115" x2="430" y2="115" stroke="#CBD5E1" stroke-width="0.75" />
+  <use xlink:href="#logo-full" href="#logo-full" transform="translate(40 87.8) scale(0.16)" />
+  <use xlink:href="#logo-full" href="#logo-full" transform="translate(240 96.3) scale(0.11)" />
+
+  <line x1="40" y1="60" x2="40" y2="115" stroke="#0047FF" stroke-width="1" stroke-dasharray="4 3" />
+  <line x1="34" y1="60" x2="46" y2="60" stroke="#0047FF" stroke-width="1" />
+  <line x1="34" y1="115" x2="46" y2="115" stroke="#0047FF" stroke-width="1" />
+
+  <text x="40" y="142" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">ESCALA PADRÃO</text>
+  <text x="40" y="156" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">160px / 42mm</text>
+  <text x="240" y="142" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">LIMITE MÍNIMO LOCKUP</text>
+  <text x="240" y="156" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">110px / 28mm</text>
+  <text x="240" y="170" font-family="JetBrains Mono, monospace" font-size="8" fill="#EF4444">ABAIXO DE 28mm: USAR ÍCONE Q12</text>
+
+  <g>
+    <rect x="560" y="67" width="48" height="48" rx="9.6" fill="#0047FF" />
+    <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(565.8 81.6) scale(0.18)" fill="#FFFFFF" />
+    <rect x="650" y="87" width="28" height="28" rx="5.6" fill="#0047FF" />
+    <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(653.4 95.05) scale(0.105)" fill="#FFFFFF" />
+    <rect x="720" y="99" width="16" height="16" rx="3.2" fill="#0047FF" />
+    <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(721.9 102.9) scale(0.06)" fill="#FFFFFF" />
+  </g>
+
+  <line x1="540" y1="115" x2="856" y2="115" stroke="#CBD5E1" stroke-width="0.75" />
+  <g font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B" text-anchor="middle">
+    <text x="584" y="142">48×48px / 12mm</text>
+    <text x="664" y="142">28×28px / 7mm</text>
+    <text x="728" y="142">16×16px / 4mm</text>
+  </g>
+
+  <text x="24" y="218" font-family="JetBrains Mono, monospace" font-size="11" fill="#EF4444">04 // USOS INCORRETOS (NÃO FAZER)</text>
+
+  <g fill="#F8FAFC" stroke="#FECACA" stroke-width="1">
+    <rect x="24" y="234" width="196" height="162" rx="8" />
+    <rect x="236" y="234" width="196" height="162" rx="8" />
+    <rect x="448" y="234" width="196" height="162" rx="8" />
+    <rect x="660" y="234" width="196" height="162" rx="8" />
+  </g>
+
+  <g stroke="#FCA5A5" stroke-width="1">
+    <line x1="40" y1="380" x2="204" y2="250" />
+    <line x1="252" y1="380" x2="416" y2="250" />
+    <line x1="464" y1="380" x2="628" y2="250" />
+    <line x1="676" y1="380" x2="840" y2="250" />
+  </g>
+
+  <g>
+    <rect x="170" y="242" width="38" height="16" rx="4" fill="#EF4444" />
+    <rect x="382" y="242" width="38" height="16" rx="4" fill="#EF4444" />
+    <rect x="594" y="242" width="38" height="16" rx="4" fill="#EF4444" />
+    <rect x="806" y="242" width="38" height="16" rx="4" fill="#EF4444" />
+  </g>
+
+  <g font-family="JetBrains Mono, monospace" font-size="8" fill="#FFFFFF" text-anchor="middle">
+    <text x="189" y="253">ERRO</text>
+    <text x="401" y="253">ERRO</text>
+    <text x="613" y="253">ERRO</text>
+    <text x="825" y="253">ERRO</text>
+  </g>
+
+  <use xlink:href="#logo-full" href="#logo-full" transform="translate(48 290) scale(0.1305 0.0558)" />
+  <text x="40" y="386" font-family="JetBrains Mono, monospace" font-size="8" fill="#EF4444">NÃO ESTICAR OU COMPRIMIR</text>
+
+  <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(276 290) scale(0.28)" fill="#A855F7" />
+  <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(356 290) scale(0.28)" fill="#F59E0B" />
+  <text x="252" y="386" font-family="JetBrains Mono, monospace" font-size="8" fill="#EF4444">NÃO ALTERAR A PALETA</text>
+
+  <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(500 294) scale(0.28)" fill="#0F172A" />
+  <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(496 290) scale(0.28)" fill="#0047FF" stroke="#0F172A" stroke-width="3" />
+  <text x="464" y="386" font-family="JetBrains Mono, monospace" font-size="8" fill="#EF4444">NÃO APLICAR SOMBRA/BORDA</text>
+
+  <g transform="rotate(-14 758 315)">
+    <rect x="716" y="290" width="48" height="48" rx="9.6" fill="#0047FF" />
+    <use xlink:href="#q12-mark" href="#q12-mark" transform="translate(721.8 304.6) scale(0.18)" fill="#FFFFFF" />
+  </g>
+  <text x="676" y="386" font-family="JetBrains Mono, monospace" font-size="8" fill="#EF4444">NÃO INCLINAR O EIXO</text>
+</svg>
