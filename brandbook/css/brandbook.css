@@ -1,0 +1,441 @@
+/* ============================================================================
+   DYDUQ12 — Manual de Identidade Visual de Logo
+   Folha técnica contínua: 210 mm × altura fluida
+   ============================================================================ */
+
+/* ----------------------------------------------------------------------------
+   Fontes locais
+   Referência temporária à pasta de fontes do currículo.
+   ---------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../curriculo/fonts/SpaceGrotesk-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../curriculo/fonts/SpaceGrotesk-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../curriculo/fonts/Inter-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("../curriculo/fonts/Inter-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../curriculo/fonts/JetBrainsMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../curriculo/fonts/JetBrainsMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("../curriculo/fonts/JetBrainsMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ----------------------------------------------------------------------------
+   Design tokens
+   ---------------------------------------------------------------------------- */
+
+:root {
+  --bg-canvas: #F1F5F9;
+  --bg-sheet: #FFFFFF;
+  --bg-card: #F8FAFC;
+  --bg-dark: #1E222B;
+
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --cobalt-primary: #0047FF;
+  --cobalt-dark: #0B3CB8;
+  --emerald: #059669;
+  --danger: #EF4444;
+
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --page-width: 210mm;
+  --page-padding: 12mm;
+  --grid-gap: 6mm;
+  --card-padding: 6mm;
+  --section-gap: 14mm;
+}
+
+/* ----------------------------------------------------------------------------
+   Reset mínimo
+   ---------------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 10pt;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ----------------------------------------------------------------------------
+   Folha contínua: 210 mm × altura fluida
+   ---------------------------------------------------------------------------- */
+
+.manual-sheet {
+  width: 210mm;
+  max-width: 210mm;
+  min-height: 100vh;
+  height: auto;
+  margin: 0 auto;
+  background: var(--bg-sheet);
+  box-sizing: border-box;
+}
+
+.brand-section {
+  width: 100%;
+  padding: 12mm;
+  box-sizing: border-box;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.brand-section:last-child {
+  border-bottom: 0;
+}
+
+.section-head {
+  margin-bottom: 6mm;
+}
+
+.section-tag {
+  display: inline-block;
+  margin: 0 0 2mm;
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--cobalt-primary);
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 16pt;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.section-description {
+  margin: 2mm 0 0;
+  max-width: 150mm;
+  color: var(--text-secondary);
+}
+
+/* ----------------------------------------------------------------------------
+   Bento Grid técnico — 12 colunas
+   ---------------------------------------------------------------------------- */
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 6mm;
+  align-items: start;
+}
+
+.col-12 {
+  grid-column: span 12;
+}
+
+.col-8 {
+  grid-column: span 8;
+}
+
+.col-6 {
+  grid-column: span 6;
+}
+
+.col-4 {
+  grid-column: span 4;
+}
+
+.col-3 {
+  grid-column: span 3;
+}
+
+/* ----------------------------------------------------------------------------
+   Cards técnicos
+   Sem box-shadow, clip-path ou backdrop-filter:
+   prioridade para compatibilidade vetorial.
+   ---------------------------------------------------------------------------- */
+
+.bento-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 6mm;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.bento-card--dark {
+  background: var(--bg-dark);
+  color: #F8FAFC;
+  border-color: #2D3340;
+}
+
+.bento-card--dark .section-title,
+.bento-card--dark h3,
+.bento-card--dark h4 {
+  color: #F8FAFC;
+}
+
+.bento-card--dark .section-description,
+.bento-card--dark p,
+.bento-card--dark li {
+  color: #CBD5E1;
+}
+
+.card-title {
+  margin: 0 0 3mm;
+  font-family: var(--font-display);
+  font-size: 11pt;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.card-text {
+  margin: 0 0 3mm;
+  color: var(--text-secondary);
+}
+
+.card-text:last-child {
+  margin-bottom: 0;
+}
+
+/* ----------------------------------------------------------------------------
+   Tipografia técnica e proteção contra overflow
+   ---------------------------------------------------------------------------- */
+
+.mono-code,
+.hex-tag {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.hex-tag {
+  display: inline-block;
+  min-width: 7ch;
+  padding: 1mm 2mm;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  font-size: 8pt;
+}
+
+.code-block {
+  margin: 0;
+  padding: 3mm;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  background: var(--bg-sheet);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  line-height: 1.4;
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.manual-sheet h1,
+.manual-sheet h2,
+.manual-sheet h3,
+.manual-sheet h4,
+.manual-sheet p,
+.manual-sheet li {
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: auto;
+}
+
+/* ----------------------------------------------------------------------------
+   SVG vetorial responsivo
+   ---------------------------------------------------------------------------- */
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.diagram-frame {
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--bg-sheet);
+  padding: 4mm;
+}
+
+.bento-card--dark .diagram-frame {
+  background: #171A21;
+  border-color: #2D3340;
+}
+
+/* ----------------------------------------------------------------------------
+   Tabelas técnicas
+   ---------------------------------------------------------------------------- */
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.5pt;
+}
+
+.spec-table th,
+.spec-table td {
+  padding: 2mm;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  vertical-align: top;
+}
+
+.spec-table th {
+  font-family: var(--font-mono);
+  font-size: 7.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.spec-table td {
+  color: var(--text-secondary);
+}
+
+.spec-table tr:last-child th,
+.spec-table tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ----------------------------------------------------------------------------
+   Estados semânticos
+   ---------------------------------------------------------------------------- */
+
+.status-approved {
+  color: var(--emerald);
+}
+
+.status-warning {
+  color: #B45309;
+}
+
+.status-danger {
+  color: var(--danger);
+}
+
+/* ----------------------------------------------------------------------------
+   Responsividade de emergência
+   A folha permanece em 210 mm em desktop/impressão.
+   ---------------------------------------------------------------------------- */
+
+@media (max-width: 820px) {
+  .manual-sheet {
+    width: 100%;
+    max-width: 210mm;
+  }
+
+  .brand-section {
+    padding: 8mm;
+  }
+
+  .bento-grid {
+    gap: 4mm;
+  }
+
+  .col-8,
+  .col-6,
+  .col-4,
+  .col-3 {
+    grid-column: span 12;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+   Impressão
+   Não define @page nem paginação fixa.
+   Apenas evita que seções e cards sejam cortados ao meio.
+   ---------------------------------------------------------------------------- */
+
+@media print {
+  body {
+    background: var(--bg-sheet);
+  }
+
+  .manual-sheet {
+    width: 210mm;
+    max-width: 210mm;
+    margin: 0;
+    background: var(--bg-sheet);
+  }
+
+  .brand-section,
+  .bento-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  svg,
+  .diagram-frame,
+  .spec-table {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .no-print {
+    display: none;
+  }
+}
